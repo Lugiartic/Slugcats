@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Slugcats</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Slugcats</h1>
+    </header>
+    <br>
+    <h2 style="text-align: center; color: white;"><u>Introducción</u></h2>
+     <!--Acá defino que son los slugcats-->
+     <div id="intro">
+        <p>Los slugcats son los principales protagonistas del juego Rain World. Son criaturas pequeñas que
+        adoptan distintos colores y habilidades. Cada slugcat posee una cantidad de pepitas de comida que
+        debe llenar para hibernar al final de un ciclo y continuar el siguiente. Hay en total 3 slugcats
+        en el juego base, 5 en DLC Downpour y 1 en DLC The Watcher.
+    </p>
+    <table>
+        <tr>
+            <td>Superviviente, Cazador y Monje</td>
+            <td>Juego base</td>
+        </tr>
+        <tr>
+            <td>Glotón, Artificer, Riachuelo,<br>Lancero y Santo</td>
+            <td>DLC Downpour</td>
+        </tr>
+        <tr>
+            <td>El Vigilante</td>
+            <td>DLC The Watcher</td>
+        </tr>
+    </table>
+    <p>Adicionalmente, hay un slugcat secreto en Downpour que se llama "???", aunque en la comunidad se lo ha bautizado como "Paincat/Inv/Sofanthiel/Gorbo", pero en este blog no abordaremos este slugcat. <br>A continuación se desarrollarán cada uno de los slugcats mencionados anteriormente.</p>
+     </div>
+    <h2 style="text-align: center; color: white;"><u>Slugcats disponibles</u></h2>
+    <section>
+        <article id="survivor">
+            <div class="container">
+                <div class="image">
+                    <img src="survivor.jpg" alt="superviviente">
+                </div>
+                <div class="text">
+                    <h3>Superviviente</h3> <!--Survivor-->
+                    <p>Este slugcat es la experiencia clásica de Rain World, debe lidiar con todos los depredadores
+                    que aparezcan su camino. El Superviviente es el personaje estándar con estadísticas normales.
+                    Necesita 4 pepitas de comida para hibernar y puede almacenar 3 más, tiene una dieta normal
+                    pero no puede comer cadáveres. <br><br>Karma inicial: 1 <br> Área de spawn: Outskirts.
+                    </p>
+                </div>
+            </div>
+        </article>
+        <article id="monk">
+            <div class="containerR">
+                <div class="textR">
+                    <h3>Monje</h3> <!--Monk-->
+                    <p>"Rain World en modo fácil". El Monje es más débil que el Superviviente, con la ventaja de
+                    que aparecen pocos depredadores y son menos agresivos, haciendo el mundo relativamente
+                    más fácil de atravesar. Necesita 3 pepitas de comida para hibernar y puede almacenar 2 más.
+                    Tiene una dieta igual a el Superviviente. <br><br>Karma inicial: 1 <br>Área de spawn: Outskirts.
+                    </p>
+                </div>
+                <div class="imageR">
+                    <img src="monk.png" alt="monje">
+                </div>
+            </div>
+        </article>
+        <article id="hunter">
+            <div class="container">
+                <div class="image">
+                    <img src="hunter.png" alt="cazador">
+                </div>
+                <div class="text">
+                    <h3>Cazador</h3> <!--Hunter-->
+                    <p>Es el slugcat mas fuerte del juego base, su campaña tiene grandes cambios ya que aparecen
+                    muchos más enemigos (algunos de ellos hacen su primera aparición) y son mas fuertes.
+                    Este slugcat solo es accesible después de completar la campaña del Superviviente y el Monje.
+                    El Cazador necesita 6 pepitas de comida para hibernar, pudiendo almacenar 3 más. Tiene una
+                    dieta carnívora permitíendole devorar cadáveres, puede comer plantas y murciélagos pero solo
+                    le brindarán 1/4 de pepita. <br><br>Karma inicial: 3 <br>Área de spawn: Farm Arrays.
+                    </p>
+                </div>
+            </div>
+        </article>
+        <article id="gourm">
+            <div class="containerR">
+                <div class="textR">
+                    <h3>Glotón</h3> <!--Gourmand-->
+                    <p>Ya terminamos de describir a los slugcats del juego base, ahora comenzamos por el DLC Downpour, el primero
+                    de ellos será el Glotón. <br> Este slugcat es redondo, lento y pesado, es capaz de aplastar a los enemigos
+                    con su peso cayendo desde gran altura. Posee la capacidad de craftear combinando 2 items diferentes, y siempre
+                    que tenga el estómago vacío podrá escupir objetos aleatorios. Se desbloquea al completar la campaña del
+                    Superviviente o la del Monje. El Glotón necesita 7 pepitas de comida para hibernar y puede guardar 4 más,
+                    tiene una dieta omnívora por lo que puede comer absolutamente todo. <br><br>Karma inicial: 1 <br>Área de spawn: Shaded Citadel.
+                    </p>
+                </div>
+                <div class="image_downpour">
+                    <img src="gourmand.png" alt="gourmand">
+                </div>
+            </div>
+        </article>
+        <article id="arti">
+            <div class="container">
+                <div class="image_downpour">
+                    <img src="artificer.png" alt="artificer">
+                </div>
+                <div class="text">
+                    <h3>Artificer</h3> <!--Artificer-->
+                    <p>Es un slugcat ágil y fuerte, inmune a las explosiones, puede craftear explosivos y producir explosiones para impulsarse en el aire. 
+                    Se desbloquea después de completar la campaña del Monje o el Superviviente. Artificer necesita 6 pepitas
+                    de comida para hibernar y puede almacenar 3 extras, tiene una dieta carnívora igual que el Cazador. <br>
+                     Artificer es el enemigo principal de los carroñeros, tiene reputación negativa y no puede subirla de ninguna
+                     manera, puesto que a lo largo de la campaña se busca venganza porque los carroñeros asesinaron a las crias del
+                    Artificer. Además, en esta campaña, son más recurrentes las patrullas de carroñeros que intentarán matar al
+                    Artificer. <br>A diferencia de los demas slugcats, Artificer empieza con un máximo de karma 1, y para avanzar a través
+                    de las puertas de karma debe matar a un carroñero cuyo nivel de karma corresponda y llevar su cuerpo a la puerta.
+                    <br><br>Karma inicial: 1 <br>Área de spawn: Garbage Wastes.
+                    </p>
+                </div>
+            </div>
+        </article>
+        <article id="riva">
+            <div class="containerR">
+                <div class="textR">
+                    <h3>Riachuelo</h3> <!--Rivulet-->
+                    <p>El Riachuelo es el slugcat más ágil de todos, teniendo las estadísticas mas altas en cuanto a velocidad de
+                    movimiento y al nadar, y altura de salto, además de tener la más alta capacidad de respiración bajo el agua. 
+                    Los ciclos en esta campaña son mucho mas cortos y las fallas de refugio son mas frecuentes. Se desbloquea al 
+                    completar la campañas del Cazador, Glotón o Artificer. Requiere 5 pepitas de comida para hibernar y puede guardar
+                    1 pepita mas, tiene una dieta normal (como la del Superviviente). El Riachuelo ya empieza con la marca de la comunicación.
+                    <br><br>Karma inicial: 1 <br>Área de spawn: Drainage System.
+                    </p>
+                </div>
+                <div class="image_downpourR">
+                    <img src="rivulet.png" alt="rivulet">
+                </div>
+            </div>
+        </article>
+        <article id="spear">
+            <div class="container">
+                <div class="image_downpour">
+                    <img src="spearmaster.png" alt="spearmaster">
+                </div>
+                <div class="text">
+                    <h3>Lancero</h3> <!--Spearmaster-->
+                    <p>El Lancero es otro de los slugcats mas ágiles, ya que tiene la capacidad de sostener una lanza en cada mano
+                    (pudiendo maniobrar 2 lanzas al mismo tiempo), además tiene la habilidad de crear lanzas con su cola. Este
+                    slugcat no tiene boca, por lo tanto para alimentarse drena la vida de las criaturas <b>vivientes</b> para llenar
+                    sus pepitas de comida, necesita 5 de éstas para hibernar y puede almacenar 5 más. Se desbloquea tras completar la
+                    campaña del Cazador, Glotón o Artificer. <br><br>Karma inicial: 1 <br>Área de spawn: Outskirts (Extensión).
+                    </p>
+                </div>
+            </div>
+        </article>
+        <article id="sait">
+            <div class="containerR">
+                <div class="textR">
+                    <h3>Santo</h3> <!--Saint-->
+                    <p>Es el último slugcat del DLC Downpour. El Santo posee la habilidad de agarrarse a las paredes y techos con su
+                    lengua, pero es incapaz de combatir y es extremadamente débil, aún así puede lanzar piedras. Este slugcat es desbloqueado
+                    tras completar la campaña del Riachuelo y la del Lancero. <br>A diferencia de las otras campañas, aquí no habrá lluvia, en su
+                    lugar habrá tormenda de nieve, además de agregar un ambiente frío durante toda la campaña. Tambien aparece una nueva mecánica: El frío, exponerse mucho tiempo a los exteriores incrementará el 
+                    nivel de frío, haciendo que el slugcat muera de hipotermia si no consigue una fuente de calor (como una linterna).
+                    El Santo necesita 4 pepitas de comida para hibernar, pudiendo almacenar 1 extra. Su dieta consiste pura y
+                    exclusivamente en plantas y frutas, es incapaz de comer carne. <br>A diferencia de otras campañas, el Santo
+                    comienza con un máximo de karma 2, y la única forma de subir el nivel máximo de karma es mediante ecos, los cuales
+                    puede visitar teniendo cualquier nivel de karma. En total debe agarrar 7 ecos para alcanzar el karma X.
+                    <br><br>Karma inicial: 2 <br>Área de spawn: Windswept Spires (Sky Islands).
+                    </p>
+                </div>
+                <div class="image_downpourR">
+                        <img src="saint.png" alt="saint">
+                    </div>
+            </div>
+        </article>
+        <article id="ripple">
+            <div class="container">
+                <div class="image">
+                    <img src="watcher.jpg" alt="watcher">
+                </div>
+                <div class="text">
+                    <h3>El Vigilante</h3> <!--The Watcher-->
+                    <p>La salida del último dlc hasta la fecha, The Watcher, agrega otro slugcat con el mismo nombre de la expansión.
+                    Sus estadísticas son iguales a las del Superviviente, pero tiene la particularidad de que a medida que avanzamos en su campaña vamos obteniendo distintas habilidades,
+                    siendo éstas las siguientes:
+                    </p>
+                    <ul>
+                        <li>
+                        <p><strong>Camuflaje:</strong> Durante un periodo limitado de tiempo podemos pasar inadvertidos para los
+                        depredadores.</p>
+                        </li>
+                        <li>
+                        <p><strong>Formar caminos:</strong> Consume una flor de karma para crear un portal con un destino random. 
+                        Usar esta habilidad sin tener una flor de karma nos llevará a una región infectada o al Borde Exterior.</p>
+                        </li>
+                        <li>
+                        <p><strong>Levitación:</strong> Nos permite levitar en el aire durante unos segundos, el tiempo que dure esta habilidad dependerá de nuestro karma actual.</p>
+                        </li>
+                        <li>
+                        <p><strong>Grietas del espacio onduladas:</strong> Creas un espacio de vacío con medusas y amebas, tocar las medusas las consumirá para llenar el medidor de The Watcher (lo que le permite usar mas habilidades),
+                        pero tocar las amebas creará un efecto de distorsión afectando al slugcat hasta matarlo.</p>
+                         </li>
+                        <li>
+                        <p><strong>Espacio ondulado:</strong> Creas un espacio similar al de la habilidad anterior, pero The Watcher entrará completamente en él.
+                        En este estado todas las criaturas y objetos no son interactuables, sin embargo las criaturas serán visibles con un contorno iluminado. Esta habilidad le permite al Vigilante evitar peligros, aunque las amebas comentadas anteriormente siguen siendo algo a tener en cuenta.
+                         Esta habilidad es necesaria para interactuar con el eco en Terraza Destrozada, obligatorio para llegar a uno de los finales de la campaña. </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+    </section>
+    <footer>
+        <section>
+            <a href="https://x.com/Milky_bat">Contactame en Twitter</a>
+        </section>
+        <p>&copy Copyright 2025</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,233 @@
+html{
+    font-family: "Open Sans", sans-serif;
+}
+
+header{
+    text-align: center;
+    background-color: #364552;
+    color: white;
+    padding: 1.5rem;
+}
+
+body{
+    margin: 0;
+    background-image: url(bg3-4.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-attachment: fixed;
+}
+
+#intro{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(30, 10%, 75%);
+    border-left: 6px solid hsl(30, 20%, 45%);
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+#intro:hover{
+    box-shadow: 0 6px 12px hsla(30, 20%, 40%, 0.2), 0 -6px 12px hsla(30, 20%, 40%, 0.2);
+}
+
+#survivor:hover{
+    box-shadow: 0 6px 12px hsla(0, 0%, 0%, 0.1), 0 -6px 12px hsla(0, 0%, 0%, 0.1);
+}
+
+#monk:hover{
+    box-shadow: 0 6px 12px hsla(50, 30%, 40%, 0.3), 0 -6px 12px hsla(50, 30%, 40%, 0.3);
+}
+
+#hunter:hover{
+    box-shadow: 0 6px 12px hsla(340, 30%, 40%, 0.3), 0 -6px 12px hsla(340, 30%, 40%, 0.3);
+}
+
+#gourm:hover{
+    box-shadow: 0 6px 12px hsla(30, 30%, 40%, 0.3), 0 -6px 12px hsla(30, 30%, 40%, 0.3);
+}
+
+#arti:hover{
+    box-shadow: 0 6px 12px hsla(0, 30%, 40%, 0.3), 0 -6px 12px hsla(0, 30%, 40%, 0.3);
+}
+
+#riva:hover{
+    box-shadow: 0 6px 12px hsla(190, 30%, 40%, 0.3), 0 -6px 12px hsla(190, 30%, 40%, 0.3);
+}
+
+#spear:hover{
+    box-shadow: 0 6px 12px hsla(270, 30%, 40%, 0.3), 0 -6px 12px hsla(270, 30%, 40%, 0.3);
+}
+
+#sait:hover{
+    box-shadow: 0 6px 12px hsla(130, 30%, 40%, 0.3), 0 -6px 12px hsla(130, 30%, 40%, 0.3);
+}
+
+#ripple:hover{
+    box-shadow: 0 6px 12px hsla(220, 30%, 40%, 0.3), 0 -6px 12px hsla(220, 30%, 40%, 0.3);
+}
+
+#survivor{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(0, 0%, 95%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+#monk{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(50, 80%, 80%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+#hunter{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(340, 70%, 85%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+#gourm{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(30, 80%, 75%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+#arti{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(0, 60%, 70%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+#riva{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(190, 70%, 85%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+#spear{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(270, 60%, 80%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+#sait{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(130, 60%, 80%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+#ripple{
+    transition: box-shadow 0.3s ease;
+    background-color: hsl(220, 70%, 80%);
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.10rem;
+    cursor: pointer;
+}
+
+table{
+    border: 2px solid #000;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+table tr td{
+    border: 2px solid #000;
+    padding: 5px;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.image img{
+    max-width: 200px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.containerR{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.imageR img{
+    max-width: 200px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.textR{
+    text-align: right;
+}
+
+.image_downpour img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.image_downpourR img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+footer{
+    background-color: #222;
+    padding: 2rem;
+    color: white;
+}
+
+footer section{
+    float: right;
+}
+
+footer p{
+    margin: 0;
+}
+
+footer a{
+    transition: color 0.3s ease;
+    color: white;
+    text-decoration: none;
+}
+
+a:hover{
+    color: cornflowerblue;
+}
